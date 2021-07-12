@@ -1,10 +1,5 @@
----
-title: 'RNA-Seq Feb 25, 2021 Workshop'
-disqus: hackmd
----
+# RNA-Seq Feb 25, 2021 Workshop
 
-RNA-Seq Workshop Handout
-===
 
 ## Table of Contents
 
